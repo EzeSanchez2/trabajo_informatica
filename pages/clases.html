@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuerpo Sano - Gestión de Clases</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Logo" />
+      <h1>Cuerpo <span>Sano</span></h1>
+    </div>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Miembros</a>
+      <a href="/index.html">Membresías</a>
+      <a href="/pages/entrenadores.html" class="active">Clases</a>
+      <a href="#">Entrenadores</a>
+      <a href="#">Reportes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="title-bar">
+      <div>
+        <h2>Gestión de Clases</h2>
+        <p>Administra los horarios y actividades del gimnasio</p>
+      </div>
+      <button class="btn add">+ Nueva Clase</button>
+    </section>
+
+    <section class="classes-grid">
+      <div class="class-card">
+        <div class="status available">Disponible</div>
+        <h3>Yoga Matutino</h3>
+        <p><strong>Instructor:</strong> Laura Fernández</p>
+        <p><strong>Horario:</strong> Lunes, Miércoles, Viernes</p>
+        <p><strong>Hora:</strong> 07:00 - 08:00 (60 min)</p>
+        <div class="capacity">
+          <span>15/20</span>
+          <div class="bar"><div class="fill blue" style="width:75%;"></div></div>
+        </div>
+        <div class="actions">
+          <button class="btn">Editar</button>
+          <button class="btn primary">Ver Detalles</button>
+        </div>
+      </div>
+
+      <div class="class-card">
+        <div class="status full">Completo</div>
+        <h3>Spinning</h3>
+        <p><strong>Instructor:</strong> Diego Montaño</p>
+        <p><strong>Horario:</strong> Martes, Jueves</p>
+        <p><strong>Hora:</strong> 18:00 - 19:00 (60 min)</p>
+        <div class="capacity">
+          <span>25/25</span>
+          <div class="bar"><div
